@@ -1,0 +1,8 @@
+Evidencia: GA7-220501096-AA4-EV03 - Componente front-end del proyecto formativo y proyectos de clase
+Aprendiz: YAZIRETH_LLERENA
+Ficha: 3336196
+Instructora: Bibiana Arias
+Proyecto: InvenTienda - Front-end en React para la gestión de inventario
+
+Enlace del repositorio en GitHub:
+https://github.com/yazirethmoreno-eng/inventienda-frontend
